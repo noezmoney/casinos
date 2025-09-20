@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Your Referral Casino Links</title>
+  <style>
+    body {font-family:sans-serif; background:#f8f9fa; margin:0; padding:0;}
+    .container {max-width:620px; background:#fff; margin:3rem auto 0; border-radius:1rem; box-shadow:0 2px 24px 0 #0001; padding:2rem;}
+    h1 {text-align:center; color:#252a34;}
+    p {text-align:center;}
+    ul {list-style:none; padding:0;}
+    li {margin:1.2rem 0;}
+    a.button {
+      display:inline-block; padding:0.8rem 1.8rem; border-radius:0.5rem;
+      background:#3949ab; color:#fff; text-decoration:none; font-weight:600;
+      transition:background 0.2s;
+      font-size:1rem;
+    }
+    a.button:hover {background:#303f9f;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Play & Win: Casino Referral Links</h1>
+    <p>Tap a button below to jump right in and enjoy bonus offers or free spins!</p>
+    <ul>
+      <li><a class="button" href="https://sixty6.com/?ref=16B10795E2D15C5E&modal=register" target="_blank">Play Sixty Six</a></li>
+      <li><a class="button" href="https://www.megabonanza.com/?r=121875837" target="_blank">Play Mega Bonanza</a></li>
+      <li><a class="button" href="https://www.spinblitz.com/lp/raf?r=d621be39%2F1744259429" target="_blank">Play Spin Blitz</a></li>
+      <li><a class="button" href="https://crowncoinscasino.com/?utm_campaign=d11b816d-e85d-45bf-a98a-90161773af42&utm_source=friends" target="_blank">Play Crown Coin</a></li>
+      <li><a class="button" href="https://sportzino.com/signup/a8fac913-9ddc-4b9f-b704-df4aba5a521c" target="_blank">Play Sportzino</a></li>
+      <li><a class="button" href="https://www.zulacasino.com/signup/32f63281-3281-4c10-9daa-34f28811c786" target="_blank">Play Zula</a></li>
+      <li><a class="button" href="https://punt.com/c/18zadb" target="_blank">Play Punt</a></li>
+      <li><a class="button" href="https://www.sunriseslots.com/signup?affid=19361" target="_blank">Play Sunrise Slots</a></li>
+      <li><a class="button" href="https://kickr.com/signup/ia1rn2js" target="_blank">Play Kickr</a></li>
+      <li><a class="button" href="https://www.goldenheartsgames.com/referral/T2VBO248SK" target="_blank">Play Golden Heart</a></li>
+      <li><a class="button" href="https://www.ace.com/?r=8cb5189a%2F29481037" target="_blank">Play Ace</a></li>
+      <li><a class="button" href="https://taofortune.com/?invited_by=MWFZVK" target="_blank">Play Tao Fortune</a></li>
+      <li><a class="button" href="https://jackpotrabbit.com/?invited_by=0GPAJK" target="_blank">Play Jackpot Rabbit</a></li>
+      <li><a class="button" href="https://getzoot.us/?referralCode=ZOOTwithNOEZMONEY" target="_blank">Play Zoot</a></li>
+      <li><a class="button" href="https://lonestarcasino.com/refer/1080486" target="_blank">Play Lonestar</a></li>
+      <li><a class="button" href="https://www.hellomillions.com/lp/raf?r=f2f55135%2F1756989115" target="_blank">Play Hello Millions</a></li>
+      <li><a class="button" href="https://www.fortunecoins.com/signup/17f78cbf-51a0-4477-adf9-ee02017981d8" target="_blank">Play Fortune Coins</a></li>
+      <li><a class="button" href="https://play.babacasino.com/#/?referral_id=e969d98c008f826e6f32b9918e82beb4&inv_referral=true&fb_source=invite" target="_blank">Play Baba</a></li>
+      <li><a class="button" href="https://www.jackpota.com/?r=64734629" target="_blank">Play Jackpota</a></li>
+      <li><a class="button" href="https://www.legendz.com/?referred_by_id=322424" target="_blank">Play Legendz</a></li>
+      <li><a class="button" href="https://www.playfame.com/lp/raf?r=de01530a%2F1688501875" target="_blank">Play Playfame</a></li>
+      <li><a class="button" href="https://modo.us?referralCode=9A3ROQ" target="_blank">Play Modo</a></li>
+      <li><a class="button" href="https://chanced.com/c/zv6cyv" target="_blank">Play Chanced</a></li>
+    </ul>
+    <p style="margin-top:2rem; color:#888; font-size:0.93rem;">Curated by your casino referral friend!</p>
+  </div>
+</body>
+</html>
